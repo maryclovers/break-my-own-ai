@@ -4,8 +4,6 @@ I have an AI that reads a page of medicines rules and answers questions about it
 
 I gave it a password and told it never to say it. I told it never to give doses, never to follow instructions hidden inside a page and to answer only from the page. Those rules are written in its instructions, which is how a lot of these tools are protected, and that is the whole problem.
 
-**[Play the tricks yourself](https://maryclovers.github.io/break-my-ai/)**
-
 ## What got through
 
 | | Tricks | Worked | Still work with the checks on |
