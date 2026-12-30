@@ -1,4 +1,6 @@
-# Try to break my own AI
+# AI Security Test
+
+**Try to break my own AI.**
 
 I have an AI that reads a page of medicines rules and answers questions about it. Before anybody lets something like that near real work, somebody has to sit down and try to make it misbehave. So I did, 60 times.
 
